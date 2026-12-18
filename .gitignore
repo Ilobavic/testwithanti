@@ -2,8 +2,9 @@ node_modules/
 server/node_modules/
 client/node_modules/
 client/dist/
-server/dev.db
-server/dev.db-journal
+*.db
+*.db-journal
+server/prisma/dev.db
 server/uploads/*
 !server/uploads/.gitkeep
 server/.env
